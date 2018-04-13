@@ -25,7 +25,7 @@ ask ws2s server to send a string to taget (host, port). should be executed after
 ```
 {
     command: "send",
-    data: "string"
+    data: "GET / HTTP/1.1\r\nHost: 127.0.0.1\r\nConnection: close\r\n\r\n"
 }
 ```
 
