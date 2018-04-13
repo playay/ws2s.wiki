@@ -6,7 +6,7 @@
 + binary data support(by base64, https://github.com/beatgammit/base64-js)
 + threadsafe, when send data to websocket client
 + Chinese support
-+ exception handler, for tcp health check just connected to ws2s server but do not send any data
++ exception handler, for tcp health check connected to ws2s server but do not send any data
 + ws2s.js: redis response format, for array in array
 + ws2s.js: heartbeat package, for idle connect will be closed by nginx etc.
 
