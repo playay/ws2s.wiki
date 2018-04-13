@@ -1,3 +1,6 @@
+# 2.1.3
++ fix ImportError: No module named 'sshtunnel'. (setup.py install_requires add sshtunnel>=0.1.3)
+
 # 2.1.2
 + ssh tunnel support(by https://github.com/pahaz/sshtunnel/)
 + ws2s.js: reconnect with max times limit
