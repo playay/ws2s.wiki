@@ -1,7 +1,7 @@
 
 
 # connect
-ask ws2s server to open a connection to taget (host, port). only last opened connection will be effective, if you execute `connect` more then one times. 
+ask ws2s server to open a connection to target (host, port). only last opened connection will be effective, if you execute `connect` more then one times. 
 
 ```
 {
@@ -21,7 +21,7 @@ ask ws2s server to open a connection to taget (host, port). only last opened con
 - if `ssh_host` is provided, ws2s server will connect (host, port) via ssh tunnel.
 
 # send
-ask ws2s server to send a string to taget (host, port). should be executed after command: `connect`.
+ask ws2s server to send a string to target (host, port). should be executed after command: `connect`.
 ```
 {
     command: "send",
@@ -30,7 +30,7 @@ ask ws2s server to send a string to taget (host, port). should be executed after
 ```
 
 # sendb
-similar to command: `send`. but the `data` field is an base64 string. useful when you want to send binary data. base64 string will be decode when sending to taget (host, port).
+similar to command: `send`. but the `data` field is an base64 string. useful when you want to send binary data. base64 string will be decode when sending to target (host, port).
 ```
 {
     command: "sendb",
